@@ -2,41 +2,39 @@
 
 Kişisel portfolyo sitem. Canlı: **https://gokberkdokmen.github.io**
 
-Tasarım [Strata — HTML5 UP](https://html5up.net/strata) (CCA 3.0) üzerine kurulu;
-içerik, iki dillilik ve proje kartları tarafımdan eklendi.
+Framework ve kütüphane yok — tek HTML, tek CSS, tek JS. GitHub Pages'te doğrudan yayınlanır.
 
 ## Yapı
 
 ```
-index.html               tek sayfa — tüm içerik burada
-assets/css/main.css      şablonun kendi stili (elle düzenlenmiyor)
-assets/css/custom.css    benim eklediğim stiller (dil, etiketler, kartlar)
-assets/js/lang.js        TR/EN dil değiştirici
-images/avatar.jpg        profil görseli
-images/work/             proje görselleri (*-thumb.jpg ızgarada, diğeri lightbox'ta)
-.nojekyll                GitHub Pages'in Jekyll işlemesini atlaması için
+index.html              tüm içerik (TR + EN)
+assets/css/style.css    tasarım — renkler/ölçüler en üstte :root içinde
+assets/js/site.js       dil değiştirici, menü, proje filtresi, animasyonlar
+images/avatar.jpg       profil fotoğrafı
+images/og-profil.jpg    link paylaşıldığında çıkan önizleme görseli
+images/work/            proje görselleri
+.nojekyll               GitHub Pages'in Jekyll işlemesini atlaması için
 ```
 
-## İki dillilik nasıl çalışıyor
+## İki dillilik
 
-Her metnin HTML içinde iki kopyası var:
+Her metnin iki kopyası var; diğer dildeki CSS ile gizleniyor:
 
 ```html
-<h2 lang="tr">Projeler</h2>
-<h2 lang="en">Selected Work</h2>
+<span lang="tr">Projeler</span><span lang="en">Work</span>
 ```
 
-`assets/js/lang.js` `<html>` etiketine `data-lang="tr"` ya da `data-lang="en"` koyuyor,
-`custom.css` de diğer dildeki kopyaları gizliyor. Seçim `localStorage`'da saklanıyor;
-ilk ziyarette tarayıcı diline göre karar veriliyor.
+Sağ üstteki TR/EN düğmesi seçimi `localStorage`'a kaydeder. İlk ziyarette tarayıcı
+diline bakılır. `?lang=en` ile doğrudan İngilizce link verilebilir
+(ör. Freelancer.com profili için `https://gokberkdokmen.github.io/?lang=en`).
 
-**Yeni metin eklerken iki dili de yazmayı unutma** — tek dilli bir etiket her iki
-görünümde de aynı kalır.
+**Yeni metin eklerken iki dili de yaz.**
 
 ## Yeni proje ekleme
 
-1. Görseli `images/work/` altına koy: `proje-thumb.jpg` (800×600) ve `proje.jpg` (en fazla 1400px genişlik).
-2. `index.html` içinde `id="two"` bölümündeki bir `<article>` bloğunu kopyalayıp düzenle.
+1. Görseli `images/work/` altına koy. Telefon ekran görüntüleri dikey (9:19.5 civarı) olmalı.
+2. `index.html` içinde `id="work"` bölümündeki bir `<article class="project">` bloğunu kopyala.
+3. `data-cat` ile filtre kategorisini ver: `mobile`, `game`, `hardware` (boşlukla birden fazla).
 
 ## Yerelde çalıştırma
 
@@ -44,5 +42,3 @@ görünümde de aynı kalır.
 python -m http.server 8000
 # http://localhost:8000
 ```
-
-`index.html` dosyasını doğrudan çift tıklayarak da açabilirsin.

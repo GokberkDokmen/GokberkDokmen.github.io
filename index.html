@@ -1,226 +1,585 @@
-<!DOCTYPE HTML>
-<!--
-	Design: Strata by HTML5 UP (html5up.net | @ajlkn)
-	Free for personal and commercial use under the CCA 3.0 license.
-	Content: Gökberk Dökmen
--->
+<!DOCTYPE html>
 <html lang="tr" data-lang="tr">
-	<head>
-		<title>Gökberk Dökmen — Yazılım Geliştiricisi</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="Gökberk Dökmen — mobil uygulamalar ve gömülü sistemler üzerine çalışan yazılım geliştiricisi. App Store ve Google Play'de yayınlanmış oyunlar, TÜBİTAK 2209-A destekli akıllı şapka prototipi." />
-		<meta name="author" content="Gökberk Dökmen" />
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Gökberk Dökmen — Android, Web & AI Chatbot Developer</title>
+	<meta name="description" content="Gökberk Dökmen — Android (Kotlin) & web developer building mobile apps, websites and AI chatbots. 3 apps live on Google Play & App Store with 600+ downloads, TÜBİTAK-funded smart hat project. Available for freelance work." />
+	<meta name="author" content="Gökberk Dökmen" />
+	<meta name="theme-color" content="#0b0d12" />
+	<link rel="canonical" href="https://gokberkdokmen.github.io/" />
 
-		<!-- Link paylaşıldığında görünen önizleme kartı -->
-		<meta property="og:type" content="website" />
-		<meta property="og:title" content="Gökberk Dökmen — Yazılım Geliştiricisi" />
-		<meta property="og:description" content="App Store ve Google Play'de yayınlanmış oyunlar, TÜBİTAK 2209-A destekli donanım prototipi." />
-		<meta property="og:url" content="https://gokberkdokmen.github.io/" />
-		<meta property="og:image" content="https://gokberkdokmen.github.io/images/og-profil.jpg" />
-		<meta property="og:image:width" content="800" />
-		<meta property="og:image:height" content="800" />
-		<meta property="og:image:alt" content="Gökberk Dökmen" />
-		<meta name="twitter:card" content="summary" />
-		<meta name="twitter:image" content="https://gokberkdokmen.github.io/images/og-profil.jpg" />
+	<!-- Link önizleme kartı -->
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="Gökberk Dökmen" />
+	<meta property="og:title" content="Gökberk Dökmen — Android, Web & AI Chatbot Developer" />
+	<meta property="og:description" content="3 apps live on Google Play & App Store · 600+ downloads · TÜBİTAK-funded smart hat · Available for freelance projects." />
+	<meta property="og:url" content="https://gokberkdokmen.github.io/" />
+	<meta property="og:image" content="https://gokberkdokmen.github.io/images/og-profil.jpg" />
+	<meta property="og:image:width" content="800" />
+	<meta property="og:image:height" content="800" />
+	<meta property="og:image:alt" content="Gökberk Dökmen" />
+	<meta name="twitter:card" content="summary" />
 
-		<link rel="icon" href="images/avatar.jpg" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="assets/css/custom.css" />
-	</head>
-	<body class="is-preload">
+	<link rel="icon" href="images/avatar.jpg" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="assets/css/style.css" />
 
-		<!-- Dil değiştirici -->
-			<button id="lang-toggle" type="button" aria-label="Change language / Dili değiştir">
-				<span lang="tr">EN</span><span lang="en">TR</span>
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"name": "Gökberk Dökmen",
+		"jobTitle": "Software Developer — Android, Web & AI Chatbots",
+		"url": "https://gokberkdokmen.github.io/",
+		"image": "https://gokberkdokmen.github.io/images/og-profil.jpg",
+		"address": { "@type": "PostalAddress", "addressLocality": "Istanbul", "addressCountry": "TR" },
+		"alumniOf": { "@type": "CollegeOrUniversity", "name": "Istanbul Aydın University" },
+		"knowsAbout": ["Android", "Kotlin", "Java", "WordPress", "JavaScript", "Python", "OpenAI API", "Chatbots", "Embedded Systems"],
+		"sameAs": [
+			"https://github.com/GokberkDokmen",
+			"https://www.linkedin.com/in/gokberkdokmen",
+			"https://www.freelancer.com/u/gokberkdokmen",
+			"https://play.google.com/store/apps/developer?id=G%C3%B6kberk+D%C3%B6kmen"
+		]
+	}
+	</script>
+</head>
+<body>
+
+<!-- İkon seti (bir kez tanımlanıp <use> ile kullanılıyor) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+	<defs>
+		<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+		<symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+		<symbol id="i-bot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="3"/><path d="M12 8V4M8 4h8"/><circle cx="9" cy="14" r="1.2" fill="currentColor"/><circle cx="15" cy="14" r="1.2" fill="currentColor"/></symbol>
+		<symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+		<symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+		<symbol id="i-data" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></symbol>
+		<symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></symbol>
+		<symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></symbol>
+		<symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+		<symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+		<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+		<symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+		<symbol id="i-brief" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+		<symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></symbol>
+		<symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5V9h3zM6.5 7.7a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.9c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v5h-3V9h2.9v1.4c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7z"/></symbol>
+		<symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2l.1.1L13.8 12v-.2L3.7 1.7zM17.2 15.4l-3.4-3.4v-.2l3.4-3.4h.1l4 2.3c1.1.7 1.1 1.7 0 2.4l-4 2.3zM17.3 15.3 13.8 11.9 3.6 22.2c.4.4 1 .4 1.7.1l12-6.9M17.3 8.5 5.3 1.6c-.7-.4-1.3-.3-1.7.1l10.2 10.2z"/></symbol>
+		<symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3-1.5z"/></symbol>
+		<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+		<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+	</defs>
+</svg>
+
+<!-- ===================== MENÜ ===================== -->
+<header class="nav">
+	<div class="container nav__inner">
+		<a href="#top" class="logo" aria-label="Gökberk Dökmen">
+			<span class="logo__mark">GD</span>
+			<span>Gökberk Dökmen</span>
+		</a>
+		<nav class="nav__links" aria-label="Main">
+			<a href="#services"><span lang="tr">Hizmetler</span><span lang="en">Services</span></a>
+			<a href="#work"><span lang="tr">Projeler</span><span lang="en">Work</span></a>
+			<a href="#experience"><span lang="tr">Deneyim</span><span lang="en">Experience</span></a>
+			<a href="#skills"><span lang="tr">Yetenekler</span><span lang="en">Skills</span></a>
+			<a href="#certificates"><span lang="tr">Sertifikalar</span><span lang="en">Certificates</span></a>
+			<a href="#contact"><span lang="tr">İletişim</span><span lang="en">Contact</span></a>
+		</nav>
+		<div class="nav__right">
+			<button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch to English">
+				<span class="opt-tr">TR</span><span class="opt-en">EN</span>
 			</button>
+			<a href="#contact" class="btn btn--primary btn--sm nav__cta"><span lang="tr">Teklif Al</span><span lang="en">Hire Me</span></a>
+			<button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+		</div>
+	</div>
+</header>
 
-		<!-- Header -->
-			<header id="header">
-				<div class="inner">
-					<a href="#" class="image avatar"><img src="images/avatar.jpg" alt="Gökberk Dökmen" /></a>
-					<h1 lang="tr"><strong>Ben Gökberk Dökmen</strong>, mobil uygulamalar ve<br />
-					gömülü sistemler üzerinde çalışan<br />
-					bir yazılım geliştiricisiyim.</h1>
-					<h1 lang="en"><strong>I am Gökberk Dökmen</strong>, a software<br />
-					developer working on mobile apps<br />
-					and embedded systems.</h1>
+<main id="top">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+	<div class="container">
+		<div class="hero__grid">
+			<div>
+				<div class="status">
+					<span class="status__dot"></span>
+					<span lang="tr">Freelance projelere açığım</span>
+					<span lang="en">Available for freelance projects</span>
 				</div>
-			</header>
-
-		<!-- Main -->
-			<div id="main">
-
-				<!-- Hakkımda / About -->
-					<section id="one">
-						<header class="major">
-							<h2 lang="tr">Fikirden mağazadaki uygulamaya kadar<br />
-							uçtan uca ürün geliştiriyorum.</h2>
-							<h2 lang="en">I build products end to end — from<br />
-							the first idea to the app store.</h2>
-						</header>
-						<p lang="tr">İstanbul Aydın Üniversitesi %100 İngilizce Yazılım Geliştirme bölümünü burslu tamamladım. React Native / Expo ve Kotlin ile mobil uygulamalar geliştiriyorum; fikir aşamasından mağaza yayınına kadar süreci yürütüyorum — tasarım, kod, yayın süreci ve abonelik altyapısı dahil. İki oyunumuz şu anda App Store ve Google Play'de yayında ve yüzlerce indirme aldı. Donanım tarafında ise cihaz üstü yapay zekâ (TensorFlow Lite) ve ESP32 ile çalışıyorum: sürücülerde uyku hali tespit eden akıllı şapka prototipim TÜBİTAK 2209-A desteği aldı.</p>
-						<p lang="en">I graduated on a scholarship from the 100% English-taught Software Development program at Istanbul Aydın University. I build mobile apps with React Native / Expo and Kotlin, taking them from the first idea all the way to the store — design, code, release process and subscription infrastructure included. Two of our games are live on the App Store and Google Play right now, with hundreds of downloads between them. On the hardware side I work with on-device AI (TensorFlow Lite) and ESP32: my smart cap prototype, which detects driver drowsiness, was awarded a TÜBİTAK 2209-A research grant.</p>
-
-						<h3 lang="tr">Kullandığım teknolojiler</h3>
-						<h3 lang="en">Tech I work with</h3>
-						<ul class="tags">
-							<li>Kotlin</li>
-							<li>Android</li>
-							<li>React Native</li>
-							<li>Expo</li>
-							<li>TypeScript</li>
-							<li>JavaScript</li>
-							<li>Firebase</li>
-							<li>Python</li>
-							<li>TensorFlow Lite</li>
-							<li>Java</li>
-							<li>C</li>
-							<li>ESP32</li>
-							<li>Arduino</li>
-							<li>Git &amp; GitHub</li>
-						</ul>
-
-						<ul class="actions">
-							<li>
-								<a href="#two" class="button" lang="tr">Projelerime Göz At</a>
-								<a href="#two" class="button" lang="en">See My Work</a>
-							</li>
-						</ul>
-					</section>
-
-				<!-- Projeler / Work -->
-					<section id="two">
-						<h2 lang="tr">Projeler</h2>
-						<h2 lang="en">Selected Work</h2>
-						<div class="row">
-
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="images/work/laserdodge.jpg" class="image fit thumb"><img src="images/work/laserdodge-thumb.jpg" alt="Laser Dodge" /></a>
-								<h3 lang="tr">Laser Dodge — Retro Arcade Oyunu</h3>
-								<h3 lang="en">Laser Dodge — Retro Arcade Game</h3>
-								<p lang="tr">Refleks temelli bir arcade oyunu. Endless, Time Attack, Hardcore ve iki kişilik battle modları; rütbe, rozet ve mağaza sistemiyle birlikte iOS ve Android üzerinde.</p>
-								<p lang="en">A reflex-based arcade game with Endless, Time Attack, Hardcore and two-player battle modes, plus ranks, badges and an in-game shop. Built for iOS and Android.</p>
-								<ul class="actions small store">
-									<li><a href="https://apps.apple.com/tr/app/laser-dodge-retro-arcade/id6770909467" target="_blank" rel="noopener" class="button small icon brands fa-app-store-ios">App Store</a></li>
-									<li><a href="https://play.google.com/store/apps/details?id=com.gokberkdokmen.laserdodge" target="_blank" rel="noopener" class="button small icon brands fa-google-play">Google Play</a></li>
-								</ul>
-							</article>
-
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="images/work/osenebusene.jpg" class="image fit thumb"><img src="images/work/osenebusene-thumb.jpg" alt="O Sene Bu Sene" /></a>
-								<h3 lang="tr">O Sene Bu Sene — Futbol Menajerliği</h3>
-								<h3 lang="en">O Sene Bu Sene — Football Manager Sim</h3>
-								<p lang="tr">Karar temelli bir menajerlik oyunu. Basın toplantılarında verdiğin cevaplar yönetim, oyuncular ve taraftar arasındaki dengeyi değiştiriyor. Abonelik altyapısı RevenueCat ile kuruldu.</p>
-								<p lang="en">A decision-driven management game: your answers in press conferences shift the balance between the board, the squad and the fans. Subscriptions handled with RevenueCat.</p>
-								<ul class="actions small store">
-									<li><a href="https://apps.apple.com/tr/app/o-sene-bu-sene-futbol/id6765880120" target="_blank" rel="noopener" class="button small icon brands fa-app-store-ios">App Store</a></li>
-									<li><a href="https://play.google.com/store/apps/details?id=com.osenebusene" target="_blank" rel="noopener" class="button small icon brands fa-google-play">Google Play</a></li>
-								</ul>
-							</article>
-
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="images/work/notick.jpg" class="image fit thumb"><img src="images/work/notick-thumb.jpg" alt="Notick" /></a>
-								<h3 lang="tr">Notick — Offline-First Görev Yönetimi</h3>
-								<h3 lang="en">Notick — Offline-First Task Manager</h3>
-								<p lang="tr">Tek kod tabanıyla iOS, Android ve web üzerinde çalışan görev ve proje yönetimi uygulaması. Expo Router, TypeScript ve Firebase üzerine kurulu; bağlantı olmadan da çalışıyor.</p>
-								<p lang="en">A task and project manager running on iOS, Android and web from a single codebase. Built on Expo Router, TypeScript and Firebase — and it keeps working offline.</p>
-								<ul class="actions small store">
-									<li>
-										<span class="button small disabled icon brands fa-app-store-ios" lang="tr">Yakında</span>
-										<span class="button small disabled icon brands fa-app-store-ios" lang="en">Coming Soon</span>
-									</li>
-									<li>
-										<span class="button small disabled icon brands fa-google-play" lang="tr">Yakında</span>
-										<span class="button small disabled icon brands fa-google-play" lang="en">Coming Soon</span>
-									</li>
-								</ul>
-							</article>
-
-							<article class="col-6 col-12-xsmall work-item">
-								<a href="images/work/akillisapka.jpg" class="image fit thumb"><img src="images/work/akillisapka-thumb.jpg" alt="TÜBİTAK 2209-A Akıllı Şapka Prototipi" /></a>
-								<h3 lang="tr">Akıllı Şapka — TÜBİTAK 2209-A</h3>
-								<h3 lang="en">Smart Cap — TÜBİTAK 2209-A</h3>
-								<p lang="tr">Uzun yol sürücüleri için uykululuk tespit sistemi. ESP32-CAM üzerinde çalışan EAR algoritması göz kapanmasını izliyor; 3 saniyeyi aşan kapanmalarda DRV2605L sürücüsü şakaklardaki motorları titreştirerek sürücüyü uyarıyor.</p>
-								<p lang="en">A drowsiness detection system for long-haul drivers. An Eye Aspect Ratio algorithm running on an ESP32-CAM tracks eye closure; past three seconds, a DRV2605L driver fires vibration motors at both temples to alert the driver.</p>
-								<ul class="actions small special store">
-									<li>
-										<span class="button small badge icon solid fa-award" lang="tr">TÜBİTAK Desteği Aldı</span>
-										<span class="button small badge icon solid fa-award" lang="en">Funded by TÜBİTAK</span>
-									</li>
-								</ul>
-							</article>
-
-						</div>
-					</section>
-
-				<!-- İletişim / Contact -->
-					<section id="three">
-						<h2 lang="tr">İletişim</h2>
-						<h2 lang="en">Get In Touch</h2>
-						<p lang="tr">İş, Staj proje ya da iş birliği için bana yazabilirsiniz. E-postalara genellikle aynı gün içinde dönüş yapıyorum.</p>
-						<p lang="en">Feel free to reach out about jobs, projects or collaboration. I usually reply within the same day.</p>
-						<div class="row">
-							<div class="col-7 col-12-small">
-								<ul class="labeled-icons">
-									<li>
-										<h3 class="icon solid fa-envelope"><span class="label">Email</span></h3>
-										<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gokberkdokmen@gmail.com" target="_blank" rel="noopener">gokberkdokmen@gmail.com</a>
-									</li>
-									<li>
-										<h3 class="icon brands fa-linkedin"><span class="label">LinkedIn</span></h3>
-										<a href="https://www.linkedin.com/in/gokberkdokmen" target="_blank" rel="noopener">linkedin.com/in/gokberkdokmen</a>
-									</li>
-									<li>
-										<h3 class="icon solid fa-phone-alt"><span class="label">Telefon</span></h3>
-										<a href="tel:+905353416887">+90 535 341 68 87</a>
-									</li>
-									<li>
-										<h3 class="icon solid fa-map-marker-alt"><span class="label">Location</span></h3>
-										<span lang="tr">İstanbul, Türkiye</span>
-										<span lang="en">Istanbul, Türkiye</span>
-									</li>
-								</ul>
-							</div>
-							<div class="col-5 col-12-small">
-								<ul class="actions stacked">
-									<li>
-										<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gokberkdokmen@gmail.com" target="_blank" rel="noopener" class="button primary fit icon solid fa-paper-plane" lang="tr">E-posta Gönder</a>
-										<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gokberkdokmen@gmail.com" target="_blank" rel="noopener" class="button primary fit icon solid fa-paper-plane" lang="en">Send an Email</a>
-									</li>
-									<li>
-										<a href="https://github.com/GokberkDokmen" target="_blank" rel="noopener" class="button fit icon brands fa-github" lang="tr">GitHub Profilim</a>
-										<a href="https://github.com/GokberkDokmen" target="_blank" rel="noopener" class="button fit icon brands fa-github" lang="en">My GitHub</a>
-									</li>
-								</ul>
-							</div>
-						</div>
-					</section>
-
+				<h1>
+					<span lang="tr">Fikrinizi <span class="grad">mağazadaki uygulamaya</span> dönüştürüyorum.</span>
+					<span lang="en">I turn ideas into <span class="grad">apps on the store.</span></span>
+				</h1>
+				<p class="hero__lead">
+					<span lang="tr">Ben Gökberk — İstanbul'da yazılım geliştiriciyim. Kotlin ile Android uygulamaları, modern web siteleri ve OpenAI destekli chatbot'lar geliştiriyorum. Tasarımdan Google Play &amp; App Store yayınına kadar uçtan uca.</span>
+					<span lang="en">I'm Gökberk, a software developer based in Istanbul. I build Android apps in Kotlin, modern websites and OpenAI-powered chatbots — end to end, from design to release on Google Play &amp; the App Store.</span>
+				</p>
+				<div class="hero__ctas">
+					<a href="#contact" class="btn btn--primary">
+						<span lang="tr">Projenizi konuşalım</span><span lang="en">Let's talk about your project</span>
+						<svg><use href="#i-arrow"/></svg>
+					</a>
+					<a href="#work" class="btn btn--ghost"><span lang="tr">Projelerimi gör</span><span lang="en">See my work</span></a>
+				</div>
 			</div>
 
-		<!-- Footer -->
-			<footer id="footer">
-				<div class="inner">
-					<ul class="icons">
-						<li><a href="https://github.com/GokberkDokmen" target="_blank" rel="noopener" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-						<li><a href="https://www.linkedin.com/in/gokberkdokmen" target="_blank" rel="noopener" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-						<li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gokberkdokmen@gmail.com" target="_blank" rel="noopener" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-					</ul>
-					<ul class="copyright">
-						<li>&copy; <span id="year">2026</span> Gökberk Dökmen</li>
+			<div class="hero__visual">
+				<div class="portrait"><img src="images/avatar.jpg" alt="Gökberk Dökmen" width="360" height="360" /></div>
+				<div class="float-card float-card--a">
+					<span class="float-card__icon"><svg><use href="#i-star"/></svg></span>
+					<span><strong>4.9 ★</strong><small lang="tr">Google Play puanı</small><small lang="en">Google Play rating</small></span>
+				</div>
+				<div class="float-card float-card--b">
+					<span class="float-card__icon"><svg><use href="#i-award"/></svg></span>
+					<span><strong>TÜBİTAK 2209-A</strong><small lang="tr">Destekli proje</small><small lang="en">Funded project</small></span>
+				</div>
+			</div>
+		</div>
+
+		<div class="stats reveal">
+			<div class="stat">
+				<div class="stat__num">600<em>+</em></div>
+				<div class="stat__label"><span lang="tr">İndirme · her gün artıyor</span><span lang="en">Downloads · growing daily</span></div>
+			</div>
+			<div class="stat">
+				<div class="stat__num">4.9<em>★</em></div>
+				<div class="stat__label"><span lang="tr">En yüksek mağaza puanı</span><span lang="en">Top store rating</span></div>
+			</div>
+			<div class="stat">
+				<div class="stat__num">3</div>
+				<div class="stat__label"><span lang="tr">Sektörde staj deneyimi</span><span lang="en">Industry internships</span></div>
+			</div>
+			<div class="stat">
+				<div class="stat__num">3</div>
+				<div class="stat__label"><span lang="tr">iOS + Android'de yayında oyun</span><span lang="en">Games live on iOS + Android</span></div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- ===================== HİZMETLER ===================== -->
+<section id="services" class="section section--alt">
+	<div class="container">
+		<div class="section-head reveal">
+			<div class="eyebrow"><span lang="tr">Hizmetler</span><span lang="en">Services</span></div>
+			<h2 class="section-title"><span lang="tr">Size nasıl yardımcı olabilirim?</span><span lang="en">How I can help you</span></h2>
+			<p class="section-lead"><span lang="tr">Küçük bir düzeltmeden sıfırdan bir ürüne kadar — net kapsam, düzenli güncelleme ve zamanında teslim.</span><span lang="en">From a quick fix to a product built from scratch — clear scope, regular updates and on-time delivery.</span></p>
+		</div>
+
+		<div class="services">
+			<article class="card reveal">
+				<div class="card__icon"><svg><use href="#i-phone"/></svg></div>
+				<h3><span lang="tr">Mobil Uygulama</span><span lang="en">Mobile Apps</span></h3>
+				<p><span lang="tr">Kotlin/Java ile native Android uygulamaları ve mevcut uygulamalara yeni özellikler.</span><span lang="en">Native Android apps in Kotlin/Java, plus new features for existing apps.</span></p>
+				<ul class="checklist">
+					<li><span lang="tr">Sıfırdan uygulama geliştirme</span><span lang="en">New apps built from scratch</span></li>
+					<li><span lang="tr">Hata düzeltme &amp; yeni ekran boyutlarına uyarlama</span><span lang="en">Bug fixes &amp; adapting UI to new screen sizes</span></li>
+					<li><span lang="tr">Bluetooth / donanım entegrasyonu</span><span lang="en">Bluetooth / hardware integration</span></li>
+					<li><span lang="tr">Google Play &amp; App Store yayını</span><span lang="en">Google Play &amp; App Store publishing</span></li>
+				</ul>
+			</article>
+			<article class="card reveal">
+				<div class="card__icon"><svg><use href="#i-globe"/></svg></div>
+				<h3><span lang="tr">Web Sitesi</span><span lang="en">Websites</span></h3>
+				<p><span lang="tr">Hızlı, mobil uyumlu ve Google'da bulunabilen tanıtım siteleri ve landing page'ler.</span><span lang="en">Fast, mobile-friendly, search-ready business sites and landing pages.</span></p>
+				<ul class="checklist">
+					<li><span lang="tr">WordPress kurulum &amp; özelleştirme</span><span lang="en">WordPress setup &amp; customisation</span></li>
+					<li><span lang="tr">HTML/CSS/JavaScript landing page</span><span lang="en">HTML/CSS/JavaScript landing pages</span></li>
+					<li><span lang="tr">Hata giderme, hız &amp; bakım</span><span lang="en">Fixes, speed &amp; maintenance</span></li>
+					<li><span lang="tr">Temel SEO &amp; Google İşletme profili</span><span lang="en">Basic SEO &amp; Google Business profile</span></li>
+				</ul>
+			</article>
+			<article class="card reveal">
+				<div class="card__icon"><svg><use href="#i-bot"/></svg></div>
+				<h3><span lang="tr">AI Chatbot &amp; Otomasyon</span><span lang="en">AI Chatbots &amp; Automation</span></h3>
+				<p><span lang="tr">İşletmenizin sorularını 7/24 yanıtlayan, tekrar eden işleri otomatikleştiren yapay zekâ çözümleri.</span><span lang="en">AI that answers your customers 24/7 and automates repetitive work.</span></p>
+				<ul class="checklist">
+					<li><span lang="tr">OpenAI API entegrasyonu</span><span lang="en">OpenAI API integration</span></li>
+					<li><span lang="tr">Web sitesi &amp; WhatsApp chatbot'u</span><span lang="en">Website &amp; WhatsApp chatbots</span></li>
+					<li><span lang="tr">Python ile veri işleme &amp; script'ler</span><span lang="en">Python data processing &amp; scripts</span></li>
+					<li><span lang="tr">Kendi dokümanlarınızdan cevap veren bot</span><span lang="en">Bots that answer from your own docs</span></li>
+				</ul>
+			</article>
+		</div>
+
+		<div class="process">
+			<div class="step reveal"><div class="step__n">01</div><h4><span lang="tr">Keşif</span><span lang="en">Discover</span></h4><p><span lang="tr">İhtiyacı dinler, kapsamı ve bütçeyi netleştiririm.</span><span lang="en">I listen, then pin down scope and budget.</span></p></div>
+			<div class="step reveal"><div class="step__n">02</div><h4><span lang="tr">Plan</span><span lang="en">Plan</span></h4><p><span lang="tr">Teslim tarihli, adım adım bir yol haritası çıkarırım.</span><span lang="en">A step-by-step roadmap with delivery dates.</span></p></div>
+			<div class="step reveal"><div class="step__n">03</div><h4><span lang="tr">Geliştirme</span><span lang="en">Build</span></h4><p><span lang="tr">Düzenli demo ve güncellemelerle ilerlerim.</span><span lang="en">Regular demos and progress updates.</span></p></div>
+			<div class="step reveal"><div class="step__n">04</div><h4><span lang="tr">Teslim &amp; Destek</span><span lang="en">Launch &amp; Support</span></h4><p><span lang="tr">Kaynak kod, yayın ve teslim sonrası destek.</span><span lang="en">Source code, release and post-launch support.</span></p></div>
+		</div>
+	</div>
+</section>
+
+<!-- ===================== PROJELER ===================== -->
+<section id="work" class="section">
+	<div class="container">
+		<div class="section-head reveal">
+			<div class="eyebrow"><span lang="tr">Seçili Projeler</span><span lang="en">Selected Work</span></div>
+			<h2 class="section-title"><span lang="tr">Gerçek kullanıcılara ulaşan ürünler</span><span lang="en">Products used by real people</span></h2>
+			<p class="section-lead"><span lang="tr">Her projede problemi, çözümü ve sonucu kısaca anlattım.</span><span lang="en">For each project: the problem, my approach and the result.</span></p>
+		</div>
+
+		<div class="filters reveal" role="group" aria-label="Filter">
+			<button class="filter is-active" data-filter="all" aria-pressed="true"><span lang="tr">Tümü</span><span lang="en">All</span></button>
+			<button class="filter" data-filter="mobile" aria-pressed="false"><span lang="tr">Mobil</span><span lang="en">Mobile</span></button>
+			<button class="filter" data-filter="game" aria-pressed="false"><span lang="tr">Oyun</span><span lang="en">Games</span></button>
+			<button class="filter" data-filter="hardware" aria-pressed="false"><span lang="tr">Donanım &amp; AI</span><span lang="en">Hardware &amp; AI</span></button>
+		</div>
+
+		<div class="projects">
+
+			<!-- O Sene Bu Sene -->
+			<article class="project project--app reveal" data-cat="mobile game" style="--glow: rgba(62,207,142,.22)">
+				<div class="project__head">
+					<img class="app-icon" src="images/apps/osenebusene-icon.jpg" alt="O Sene Bu Sene icon" width="72" height="72" loading="lazy" />
+					<div class="project__title">
+						<h3>O Sene Bu Sene — Futbol</h3>
+						<p class="project__tagline"><span lang="tr">Türk futbol kültürüne özel, kart tabanlı teknik direktörlük simülasyonu.</span><span lang="en">A card-based football manager sim rooted in Turkish football culture.</span></p>
+					</div>
+					<div class="project__rating"><svg><use href="#i-star"/></svg><b>4.9</b><span>Google Play</span></div>
+				</div>
+				<div class="gallery" tabindex="0" aria-label="O Sene Bu Sene screenshots">
+					<img src="images/apps/osenebusene-1.jpg" alt="" width="600" height="1300" loading="lazy" />
+					<img src="images/apps/osenebusene-2.jpg" alt="" width="600" height="1300" loading="lazy" />
+					<img src="images/apps/osenebusene-3.jpg" alt="" width="600" height="1300" loading="lazy" />
+					<img src="images/apps/osenebusene-4.jpg" alt="" width="600" height="1300" loading="lazy" />
+					<img src="images/apps/osenebusene-5.jpg" alt="" width="600" height="1300" loading="lazy" />
+				</div>
+				<div class="project__body">
+					<div class="case">
+						<div><span class="k"><span lang="tr">Problem</span><span lang="en">Problem</span></span><p><span lang="tr">Menajerlik oyunları sayılara ve taktiğe boğuluyor; futbolun asıl kaosu — basın, yönetim, taraftar — eksik kalıyor.</span><span lang="en">Manager games drown in numbers and tactics, missing football's real chaos — the press, the board and the fans.</span></p></div>
+						<div><span class="k"><span lang="tr">Çözüm</span><span lang="en">Approach</span></span><p><span lang="tr">280 günlük sezon boyunca her kartta sağa/sola kaydırarak karar verilen, 5000+ senaryolu bir oyun; abonelik altyapısı RevenueCat ile kuruldu.</span><span lang="en">Swipe left or right on every card across a 280-day season with 5,000+ scenarios; subscriptions built with RevenueCat.</span></p></div>
+						<div><span class="k"><span lang="tr">Sonuç</span><span lang="en">Result</span></span><p><span lang="tr">App Store ve Google Play'de yayında; Google Play'de <b>4.9★</b>, App Store'da <b>4.6★</b>.</span><span lang="en">Live on both stores — <b>4.9★</b> on Google Play and <b>4.6★</b> on the App Store.</span></p></div>
+					</div>
+					<div class="project__side">
+						<div class="project__meta"><span class="chip chip--accent">iOS + Android</span><span class="chip">RevenueCat</span><span class="chip" lang="tr">Abonelik</span><span class="chip" lang="en">Subscriptions</span></div>
+						<div class="store-btns">
+							<a class="btn btn--ghost btn--sm" href="https://play.google.com/store/apps/details?id=com.osenebusene" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg>Google Play</a>
+							<a class="btn btn--ghost btn--sm" href="https://apps.apple.com/tr/app/o-sene-bu-sene-futbol/id6765880120" target="_blank" rel="noopener"><svg><use href="#i-apple"/></svg>App Store</a>
+						</div>
+					</div>
+				</div>
+			</article>
+
+			<!-- Laser Dodge -->
+			<article class="project project--app reveal" data-cat="mobile game" style="--glow: rgba(255,62,160,.22)">
+				<div class="project__head">
+					<img class="app-icon" src="images/apps/laserdodge-icon.jpg" alt="Laser Dodge icon" width="72" height="72" loading="lazy" />
+					<div class="project__title">
+						<h3>Laser Dodge — Retro Arcade</h3>
+						<p class="project__tagline"><span lang="tr">Dört yönden gelen lazerlerden kaçtığın piksel art refleks oyunu.</span><span lang="en">A pixel-art reflex game — dodge lasers from all four sides.</span></p>
+					</div>
+					<div class="project__rating"><svg><use href="#i-star"/></svg><b>5.0</b><span>App Store</span></div>
+				</div>
+				<div class="gallery" tabindex="0" aria-label="Laser Dodge screenshots">
+					<img src="images/apps/laserdodge-1.jpg" alt="" width="600" height="1304" loading="lazy" />
+					<img src="images/apps/laserdodge-2.jpg" alt="" width="600" height="1304" loading="lazy" />
+					<img src="images/apps/laserdodge-3.jpg" alt="" width="600" height="1304" loading="lazy" />
+					<img src="images/apps/laserdodge-4.jpg" alt="" width="600" height="1304" loading="lazy" />
+					<img src="images/apps/laserdodge-5.jpg" alt="" width="600" height="1304" loading="lazy" />
+				</div>
+				<div class="project__body">
+					<div class="case">
+						<div><span class="k"><span lang="tr">Kapsam</span><span lang="en">Scope</span></span><p><span lang="tr">9 farklı dünya, 11 karakter; Endless, Time Attack, Hardcore ve aynı cihazda 1v1 battle modu.</span><span lang="en">9 worlds and 11 characters; Endless, Time Attack, Hardcore and a same-device 1v1 battle mode.</span></p></div>
+						<div><span class="k"><span lang="tr">Çözüm</span><span lang="en">Approach</span></span><p><span lang="tr">Kombo/çarpan skoru, güçlendirmeler, rütbe ve rozet sistemi, oyun içi mağaza ve reklam entegrasyonu ile tekrar oynanabilirlik.</span><span lang="en">Combo multipliers, power-ups, ranks, badges, an in-game shop and ads integration for replayability.</span></p></div>
+						<div><span class="k"><span lang="tr">Sonuç</span><span lang="en">Result</span></span><p><span lang="tr">App Store ve Google Play'de yayında, App Store'da <b>5.0★</b>.</span><span lang="en">Live on both stores with a <b>5.0★</b> App Store rating.</span></p></div>
+					</div>
+					<div class="project__side">
+						<div class="project__meta"><span class="chip chip--accent">iOS + Android</span><span class="chip">Arcade</span><span class="chip" lang="tr">Uygulama içi satın alma</span><span class="chip" lang="en">In-app purchases</span></div>
+						<div class="store-btns">
+							<a class="btn btn--ghost btn--sm" href="https://play.google.com/store/apps/details?id=com.gokberkdokmen.laserdodge" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg>Google Play</a>
+							<a class="btn btn--ghost btn--sm" href="https://apps.apple.com/tr/app/laser-dodge-retro-arcade/id6770909467" target="_blank" rel="noopener"><svg><use href="#i-apple"/></svg>App Store</a>
+						</div>
+					</div>
+				</div>
+			</article>
+
+			<!-- Fruit Blast -->
+			<article class="project project--app reveal" data-cat="mobile game" style="--glow: rgba(255,196,0,.22)">
+				<div class="project__head">
+					<img class="app-icon" src="images/apps/fruitblast-icon.jpg" alt="Fruit Blast icon" width="72" height="72" loading="lazy" />
+					<div class="project__title">
+						<h3>Fruit Blast: Juice Island</h3>
+						<p class="project__tagline"><span lang="tr">Meyveleri patlatıp ada müşterilerine meyve suyu servis ettiğin rahatlatıcı bulmaca oyunu.</span><span lang="en">A cozy tap-to-blast puzzle game — blast fruit and serve juice to island customers.</span></p>
+					</div>
+					<div class="project__rating"><svg><use href="#i-star"/></svg><b>5.0</b><span>App Store</span></div>
+				</div>
+				<div class="gallery" tabindex="0" aria-label="Fruit Blast screenshots">
+					<img src="images/apps/fruitblast-1.jpg" alt="" width="600" height="1304" loading="lazy" />
+					<img src="images/apps/fruitblast-2.jpg" alt="" width="600" height="1304" loading="lazy" />
+					<img src="images/apps/fruitblast-3.jpg" alt="" width="600" height="1304" loading="lazy" />
+					<img src="images/apps/fruitblast-4.jpg" alt="" width="600" height="1304" loading="lazy" />
+					<img src="images/apps/fruitblast-5.jpg" alt="" width="600" height="1304" loading="lazy" />
+				</div>
+				<div class="project__body">
+					<div class="case">
+						<div><span class="k"><span lang="tr">Kapsam</span><span lang="en">Scope</span></span><p><span lang="tr">Sipariş sistemi, büyüyen ve keşfedilen ada haritası, tarif/blender mekaniği ve her seviyede farklı mini oyunlar.</span><span lang="en">An order system, an expanding island map, a recipe &amp; blender mechanic and new mini-games every level.</span></p></div>
+						<div><span class="k"><span lang="tr">Çözüm</span><span lang="en">Approach</span></span><p><span lang="tr">Klasik "patlat" bulmacasını hikâyeli bir dükkân yönetimiyle birleştirerek oyuncuyu her gün geri getiren bir döngü kuruldu.</span><span lang="en">Blends a classic blast puzzle with light shop management, creating a loop that brings players back daily.</span></p></div>
+						<div><span class="k"><span lang="tr">Sonuç</span><span lang="en">Result</span></span><p><span lang="tr">App Store ve Google Play'de yayında, App Store'da <b>5.0★</b>.</span><span lang="en">Live on both stores with a <b>5.0★</b> App Store rating.</span></p></div>
+					</div>
+					<div class="project__side">
+						<div class="project__meta"><span class="chip chip--accent">iOS + Android</span><span class="chip" lang="tr">Bulmaca</span><span class="chip" lang="en">Puzzle</span><span class="chip" lang="tr">Casual</span><span class="chip" lang="en">Casual</span></div>
+						<div class="store-btns">
+							<a class="btn btn--ghost btn--sm" href="https://play.google.com/store/apps/details?id=gky.puzzlegames" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg>Google Play</a>
+							<a class="btn btn--ghost btn--sm" href="https://apps.apple.com/tr/app/fruit-blast-juice-island/id6828003098" target="_blank" rel="noopener"><svg><use href="#i-apple"/></svg>App Store</a>
+						</div>
+					</div>
+				</div>
+			</article>
+
+			<!-- Akıllı Şapka -->
+			<article class="project project--split reveal" data-cat="hardware">
+				<div class="project__media" style="--glow: rgba(90,140,255,.28)">
+					<span class="project__badge"><svg><use href="#i-award"/></svg>TÜBİTAK 2209-A</span>
+					<div class="photo-frame"><img src="images/work/akillisapka-thumb.jpg" alt="Smart hat prototype" width="800" height="600" loading="lazy" /></div>
+				</div>
+				<div class="project__content">
+					<div class="project__meta"><span class="chip chip--accent" lang="tr">Proje Yöneticisi</span><span class="chip chip--accent" lang="en">Project Manager</span><span class="chip">ESP32-CAM</span><span class="chip">C/C++</span><span class="chip" lang="tr">Görüntü işleme</span><span class="chip" lang="en">Computer vision</span></div>
+					<h3><span lang="tr">Akıllı Şapka — Sürücü Uyku Tespiti</span><span lang="en">Smart Hat — Driver Drowsiness Detection</span></h3>
+					<p class="project__tagline"><span lang="tr">Uzun yol sürücülerinde göz kapanmasını algılayıp titreşimle uyaran giyilebilir prototip.</span><span lang="en">A wearable that detects eye closure in long-haul drivers and alerts them with vibration.</span></p>
+					<div class="case">
+						<div><span class="k"><span lang="tr">Problem</span><span lang="en">Problem</span></span><p><span lang="tr">Yorgunluğa bağlı dikkat kayıpları uzun yolda ciddi kazalara yol açıyor.</span><span lang="en">Fatigue-related attention lapses cause serious accidents on long hauls.</span></p></div>
+						<div><span class="k"><span lang="tr">Çözüm</span><span lang="en">Approach</span></span><p><span lang="tr">Mini kamera, mikrodenetleyici ve şakaklardaki titreşim motorları entegre edildi; EAR algoritması 3 saniyeyi aşan göz kapanmasında DRV2605L ile uyarı veriyor.</span><span lang="en">A mini camera, microcontroller and temple vibration motors; an Eye Aspect Ratio algorithm triggers a DRV2605L haptic alert after 3+ seconds of eye closure.</span></p></div>
+						<div><span class="k"><span lang="tr">Rolüm</span><span lang="en">My role</span></span><p><span lang="tr">Uçtan uca proje yönetimi: gereksinim analizi, bütçe, prototip testleri ve TÜBİTAK raporlaması.</span><span lang="en">End-to-end project management: requirements, budget, prototype testing and TÜBİTAK reporting.</span></p></div>
+					</div>
+				</div>
+			</article>
+
+			<!-- Notick -->
+			<article class="project project--split reveal" data-cat="mobile">
+				<div class="project__media" style="--glow: rgba(160,100,255,.28)">
+					<span class="project__badge"><svg><use href="#i-tool"/></svg><span lang="tr">Kişisel araç</span><span lang="en">Personal tool</span></span>
+					<div class="photo-frame"><img src="images/work/notick-thumb.jpg" alt="Notick screenshot" width="800" height="600" loading="lazy" /></div>
+				</div>
+				<div class="project__content">
+					<div class="project__meta"><span class="chip chip--accent">iOS · Android · Web</span><span class="chip">Expo</span><span class="chip">TypeScript</span><span class="chip">Firebase</span></div>
+					<h3>Notick — <span lang="tr">Görev Yönetimi</span><span lang="en">Task Manager</span></h3>
+					<p class="project__tagline"><span lang="tr">Kendi projelerimi geliştirirken kullandığım, internetsiz de çalışan görev ve proje takip aracı.</span><span lang="en">The offline-first task &amp; project tracker I built for — and use on — my own projects.</span></p>
+					<div class="case">
+						<div><span class="k"><span lang="tr">Neden</span><span lang="en">Why</span></span><p><span lang="tr">Birden fazla uygulamayı aynı anda geliştirirken görevleri tek yerden, her cihazda takip etmek için yazdım. Mağazada yayında değil; günlük iş akışımın parçası.</span><span lang="en">Built to track tasks across several apps in parallel, on any device. Not on the stores — it's part of my daily workflow.</span></p></div>
+						<div><span class="k"><span lang="tr">Çözüm</span><span lang="en">Approach</span></span><p><span lang="tr">Tek kod tabanıyla iOS, Android ve web; offline-first veri katmanı sayesinde bağlantı kopsa da veri kaybolmuyor.</span><span lang="en">One codebase for iOS, Android and web, with an offline-first data layer so nothing is lost without a connection.</span></p></div>
+					</div>
+				</div>
+			</article>
+
+		</div>
+
+	</div>
+</section>
+
+<!-- ===================== DENEYİM ===================== -->
+<section id="experience" class="section section--alt">
+	<div class="container">
+		<div class="section-head reveal">
+			<div class="eyebrow"><span lang="tr">Deneyim</span><span lang="en">Experience</span></div>
+			<h2 class="section-title"><span lang="tr">Kurumsal deneyim ve araştırma</span><span lang="en">Industry &amp; research experience</span></h2>
+		</div>
+
+		<div class="exp-grid">
+			<div class="timeline reveal">
+				<div class="tl-item is-current">
+					<div class="tl-date"><span lang="tr">05/2026 — Devam ediyor</span><span lang="en">05/2026 — Present</span></div>
+					<h4><span lang="tr">Proje Yöneticisi — TÜBİTAK 2209-A</span><span lang="en">Project Manager — TÜBİTAK 2209-A</span></h4>
+					<div class="tl-org"><span lang="tr">İstanbul Aydın Üniversitesi</span><span lang="en">Istanbul Aydın University</span></div>
+					<ul>
+						<li><span lang="tr">Sürücü uyku tespiti yapan akıllı şapka prototipinin uçtan uca yönetimi</span><span lang="en">End-to-end management of a driver-drowsiness smart hat prototype</span></li>
+						<li><span lang="tr">Mikrodenetleyici, kamera ve haptik motor entegrasyonu; görüntü işleme</span><span lang="en">Microcontroller, camera and haptic motor integration; image processing</span></li>
+						<li><span lang="tr">Gereksinim analizi, bütçe planlama, test ve raporlama</span><span lang="en">Requirements, budgeting, testing and reporting</span></li>
 					</ul>
 				</div>
-			</footer>
+				<div class="tl-item is-current">
+					<div class="tl-date"><span lang="tr">01/2026 — Devam ediyor</span><span lang="en">01/2026 — Present</span></div>
+					<h4><span lang="tr">Mobil Uygulama Geliştirici</span><span lang="en">Mobile App Developer</span></h4>
+					<div class="tl-org"><span lang="tr">Takım projesi</span><span lang="en">Team project</span></div>
+					<ul>
+						<li><span lang="tr">3 mobil oyun App Store ve Google Play'de yayınlandı</span><span lang="en">Shipped 3 mobile games to the App Store and Google Play</span></li>
+						<li><span lang="tr">Abonelik, uygulama içi satın alma ve mağaza yayın süreçleri</span><span lang="en">Subscriptions, in-app purchases and store release workflows</span></li>
+					</ul>
+				</div>
+				<div class="tl-item">
+					<div class="tl-date">11/2025 — 12/2025</div>
+					<h4><span lang="tr">Yazılım Geliştirici Stajyer</span><span lang="en">Software Developer Intern</span></h4>
+					<div class="tl-org">Corvass Telekom</div>
+					<ul>
+						<li><span lang="tr">Telekomünikasyon projelerinde API entegrasyonu</span><span lang="en">API integration on telecom projects</span></li>
+						<li><span lang="tr">Teknik destek taleplerinin analizi ve çözümü</span><span lang="en">Analysing and resolving technical support requests</span></li>
+					</ul>
+				</div>
+				<div class="tl-item">
+					<div class="tl-date">07/2025 — 09/2025</div>
+					<h4><span lang="tr">Yazılım Geliştirici Stajyer</span><span lang="en">Software Developer Intern</span></h4>
+					<div class="tl-org">Hareket Proje Taşımacılığı</div>
+					<ul>
+						<li><span lang="tr">DBeaver ile SQL sorguları ve veri doğrulama</span><span lang="en">SQL queries and data validation in DBeaver</span></li>
+						<li><span lang="tr">Kullanıcı destek talepleri ve sistem izleme</span><span lang="en">User support and system monitoring</span></li>
+					</ul>
+				</div>
+				<div class="tl-item">
+					<div class="tl-date">09/2024 — 01/2025</div>
+					<h4><span lang="tr">Yazılım Geliştirici Stajyer</span><span lang="en">Software Developer Intern</span></h4>
+					<div class="tl-org">Atmaca Holding / Sunny Elektronik</div>
+					<ul>
+						<li><span lang="tr">Ar-Ge'de TV yazılım/donanım test ve analizleri</span><span lang="en">TV software/hardware testing and analysis in R&amp;D</span></li>
+						<li><span lang="tr">Ürün geliştirme için patent araştırması</span><span lang="en">Patent research for product development</span></li>
+					</ul>
+				</div>
+			</div>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.poptrox.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-			<script src="assets/js/lang.js"></script>
+			<div class="side-stack">
+				<div class="card edu reveal">
+					<div class="card__icon"><svg><use href="#i-award"/></svg></div>
+					<h4><span lang="tr">İstanbul Aydın Üniversitesi</span><span lang="en">Istanbul Aydın University</span></h4>
+					<p><span lang="tr">Yazılım Geliştirme (%100 İngilizce) · 2021 — 2026</span><span lang="en">Software Development (100% English) · 2021 — 2026</span></p>
+				</div>
+				<div class="card edu reveal">
+					<h4 style="margin-bottom:18px"><span lang="tr">Diller</span><span lang="en">Languages</span></h4>
+					<div class="lang-bars">
+						<div>
+							<div class="lang-bar__top"><span><span lang="tr">Türkçe</span><span lang="en">Turkish</span></span><span lang="tr">Ana dil</span><span lang="en">Native</span></div>
+							<div class="bar"><i style="width:100%"></i></div>
+						</div>
+						<div>
+							<div class="lang-bar__top"><span><span lang="tr">İngilizce</span><span lang="en">English</span></span><span>B2</span></div>
+							<div class="bar"><i style="width:72%"></i></div>
+						</div>
+						<div>
+							<div class="lang-bar__top"><span><span lang="tr">Almanca</span><span lang="en">German</span></span><span>A1</span></div>
+							<div class="bar"><i style="width:18%"></i></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
 
-	</body>
+<!-- ===================== YETENEKLER ===================== -->
+<section id="skills" class="section">
+	<div class="container">
+		<div class="section-head reveal">
+			<div class="eyebrow"><span lang="tr">Yetenekler</span><span lang="en">Skills</span></div>
+			<h2 class="section-title"><span lang="tr">Kullandığım teknolojiler</span><span lang="en">Tools &amp; technologies</span></h2>
+		</div>
+		<div class="skills">
+			<div class="card skill-group reveal">
+				<h4><svg><use href="#i-phone"/></svg><span lang="tr">Mobil</span><span lang="en">Mobile</span></h4>
+				<div class="tags"><span class="tag">Kotlin</span><span class="tag">Java</span><span class="tag">Android Studio</span><span class="tag">Android SDK</span><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">Firebase</span><span class="tag">RevenueCat</span></div>
+			</div>
+			<div class="card skill-group reveal">
+				<h4><svg><use href="#i-globe"/></svg>Web</h4>
+				<div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">WordPress</span><span class="tag">REST API</span></div>
+			</div>
+			<div class="card skill-group reveal">
+				<h4><svg><use href="#i-bot"/></svg><span lang="tr">Yapay Zekâ &amp; Veri</span><span lang="en">AI &amp; Data</span></h4>
+				<div class="tags"><span class="tag">OpenAI API</span><span class="tag">Python</span><span class="tag" lang="tr">Veri bilimi</span><span class="tag" lang="en">Data science</span><span class="tag">TensorFlow Lite</span><span class="tag">SQL</span><span class="tag">Jupyter</span></div>
+			</div>
+			<div class="card skill-group reveal">
+				<h4><svg><use href="#i-chip"/></svg><span lang="tr">Gömülü Sistemler</span><span lang="en">Embedded</span></h4>
+				<div class="tags"><span class="tag">C</span><span class="tag">C++</span><span class="tag">Arduino</span><span class="tag">ESP32</span><span class="tag" lang="tr">Görüntü işleme</span><span class="tag" lang="en">Image processing</span></div>
+			</div>
+			<div class="card skill-group reveal">
+				<h4><svg><use href="#i-tool"/></svg><span lang="tr">Araçlar</span><span lang="en">Tools</span></h4>
+				<div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">DBeaver</span><span class="tag">Excel</span><span class="tag">SAP (<span lang="tr">temel</span><span lang="en">basics</span>)</span></div>
+			</div>
+			<div class="card skill-group reveal">
+				<h4><svg><use href="#i-code"/></svg><span lang="tr">AI ile Geliştirme</span><span lang="en">AI-assisted Dev</span></h4>
+				<div class="tags"><span class="tag">Claude</span><span class="tag">ChatGPT</span><span class="tag">Gemini</span><span class="tag" lang="tr">Kod inceleme</span><span class="tag" lang="en">Code review</span></div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- ===================== SERTİFİKALAR ===================== -->
+<section id="certificates" class="section section--alt">
+	<div class="container">
+		<div class="section-head reveal">
+			<div class="eyebrow"><span lang="tr">Sertifikalar</span><span lang="en">Certificates</span></div>
+			<h2 class="section-title"><span lang="tr">Sürekli öğreniyorum</span><span lang="en">Always learning</span></h2>
+		</div>
+		<div class="certs">
+			<article class="card cert reveal">
+				<div class="cert__top"><span class="cert__logo" style="color:#5fb3ff">DL.AI</span><span class="cert__done"><svg><use href="#i-check"/></svg><span lang="tr">Tamamlandı</span><span lang="en">Completed</span> · 08/2025</span></div>
+				<h4>Building Systems with the ChatGPT API</h4>
+				<p><span lang="tr">DeepLearning.AI — OpenAI API ile LLM tabanlı sistemler.</span><span lang="en">DeepLearning.AI — building LLM-based systems with the OpenAI API.</span></p>
+				<p class="cert__why"><span lang="tr">Uygulamalara ve müşteri projelerine yapay zekâ entegre edebilmek için aldım.</span><span lang="en">To integrate AI into my apps and client projects.</span></p>
+			</article>
+			<article class="card cert reveal">
+				<div class="cert__top"><span class="cert__logo" style="color:#3ea0ff">SAP</span><span class="cert__done"><svg><use href="#i-check"/></svg><span lang="tr">Tamamlandı</span><span lang="en">Completed</span> · 11/2026</span></div>
+				<h4>Getting Started with SAP</h4>
+				<p><span lang="tr">SAP Learning — ERP, SaaS ve SAP Business AI temelleri.</span><span lang="en">SAP Learning — ERP, SaaS and SAP Business AI fundamentals.</span></p>
+				<p class="cert__why"><span lang="tr">Kurumsal ERP sistemlerinin nasıl çalıştığını anlamak için aldım.</span><span lang="en">To understand how enterprise ERP systems work.</span></p>
+			</article>
+			<article class="card cert reveal">
+				<div class="cert__top"><span class="cert__logo" style="color:#ff8a1f">KOSGEB</span><span class="cert__done"><svg><use href="#i-check"/></svg><span lang="tr">Tamamlandı</span><span lang="en">Completed</span> · 05/2026</span></div>
+				<h4><span lang="tr">İleri Girişimcilik Eğitimi</span><span lang="en">Advanced Entrepreneurship Training</span></h4>
+				<p><span lang="tr">İş planı, finansal planlama ve şirket yönetimi.</span><span lang="en">Business planning, financial planning and management.</span></p>
+				<p class="cert__why"><span lang="tr">Kendi ürünlerimi bir şirket çatısı altında büyütmeye hazırlanmak için aldım.</span><span lang="en">To prepare for growing my products into a company.</span></p>
+			</article>
+			<article class="card cert reveal">
+				<div class="cert__top"><span class="cert__logo" style="color:#ff8a1f">KOSGEB</span><span class="cert__done"><svg><use href="#i-check"/></svg><span lang="tr">Tamamlandı</span><span lang="en">Completed</span> · 05/2026</span></div>
+				<h4><span lang="tr">Geleneksel Girişimcilik Eğitimi</span><span lang="en">Entrepreneurship Training</span></h4>
+				<p><span lang="tr">İş fikri geliştirme ve girişim kurma temelleri.</span><span lang="en">From business idea to founding a startup.</span></p>
+				<p class="cert__why"><span lang="tr">Uygulama fikirlerimi planlı bir girişime dönüştürmeyi öğrenmek için aldım.</span><span lang="en">To learn how to turn app ideas into a planned venture.</span></p>
+			</article>
+			<article class="card cert reveal">
+				<div class="cert__top"><span class="cert__logo" style="color:#21a0d2">WP</span><span class="cert__done"><svg><use href="#i-check"/></svg><span lang="tr">Tamamlandı</span><span lang="en">Completed</span> · 06/2023</span></div>
+				<h4><span lang="tr">WordPress Sertifikası</span><span lang="en">WordPress Certificate</span></h4>
+				<p><span lang="tr">Cron Yazılım Topluluğu / İAÜ — site kurulumu ve yönetimi.</span><span lang="en">Cron Software Community / IAU — site setup and management.</span></p>
+				<p class="cert__why"><span lang="tr">Müşteriler için hızlıca profesyonel web siteleri kurabilmek için aldım.</span><span lang="en">To build professional websites for clients quickly.</span></p>
+			</article>
+			<article class="card cert reveal">
+				<div class="cert__top"><span class="cert__logo" style="color:#4f8bff">Ford Otosan</span><span class="cert__done"><svg><use href="#i-check"/></svg><span lang="tr">Tamamlandı</span><span lang="en">Completed</span> · 03/2026</span></div>
+				<h4><span lang="tr">Kariyer ve Gelişim Haftası</span><span lang="en">Career &amp; Development Week</span></h4>
+				<p><span lang="tr">Katılım ve başarı sertifikaları.</span><span lang="en">Certificates of participation and achievement.</span></p>
+				<p class="cert__why"><span lang="tr">Otomotiv sektörünü ve kurumsal kariyer yollarını yakından tanımak için katıldım.</span><span lang="en">To get to know the automotive industry and corporate careers up close.</span></p>
+			</article>
+		</div>
+	</div>
+</section>
+
+<!-- ===================== İLETİŞİM ===================== -->
+<section id="contact" class="section">
+	<div class="container">
+		<div class="cta reveal">
+			<div>
+				<div class="eyebrow"><span lang="tr">İletişim</span><span lang="en">Contact</span></div>
+				<h2><span lang="tr">Bir projeniz mi var? Konuşalım.</span><span lang="en">Have a project in mind? Let's talk.</span></h2>
+				<p><span lang="tr">Projenizi birkaç cümleyle anlatın; aynı gün içinde kapsam ve fiyat önerisiyle dönüş yapayım.</span><span lang="en">Tell me about your project in a few sentences — I'll get back the same day with scope and a quote.</span></p>
+				<div class="hero__ctas">
+					<a href="mailto:gokberkdokmen@gmail.com?subject=Proje%20%2F%20Project" class="btn btn--primary"><svg><use href="#i-mail"/></svg><span lang="tr">E-posta gönder</span><span lang="en">Send an email</span></a>
+					<a href="https://www.freelancer.com/u/gokberkdokmen" target="_blank" rel="noopener" class="btn btn--ghost"><svg><use href="#i-brief"/></svg><span lang="tr">Freelancer.com'da işe al</span><span lang="en">Hire on Freelancer.com</span></a>
+				</div>
+			</div>
+			<div class="contact-list">
+				<a class="contact-item" href="mailto:gokberkdokmen@gmail.com"><span class="contact-item__icon"><svg><use href="#i-mail"/></svg></span><span><small>E-mail</small><span class="v">gokberkdokmen@gmail.com</span></span></a>
+				<a class="contact-item" href="https://www.linkedin.com/in/gokberkdokmen" target="_blank" rel="noopener"><span class="contact-item__icon"><svg><use href="#i-linkedin"/></svg></span><span><small>LinkedIn</small><span class="v">in/gokberkdokmen</span></span></a>
+				<a class="contact-item" href="https://github.com/GokberkDokmen" target="_blank" rel="noopener"><span class="contact-item__icon"><svg><use href="#i-github"/></svg></span><span><small>GitHub</small><span class="v">GokberkDokmen</span></span></a>
+				<div class="contact-item"><span class="contact-item__icon"><svg><use href="#i-pin"/></svg></span><span><small><span lang="tr">Konum</span><span lang="en">Location</span></small><span class="v"><span lang="tr">İstanbul, Türkiye · Uzaktan çalışıyorum</span><span lang="en">Istanbul, Türkiye · Working remotely</span></span></span></div>
+			</div>
+		</div>
+	</div>
+</section>
+
+</main>
+
+<footer class="footer">
+	<div class="container footer__inner">
+		<span>&copy; <span id="year">2026</span> Gökberk Dökmen</span>
+		<div class="socials">
+			<a href="https://github.com/GokberkDokmen" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
+			<a href="https://www.linkedin.com/in/gokberkdokmen" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
+			<a href="https://play.google.com/store/apps/developer?id=G%C3%B6kberk+D%C3%B6kmen" target="_blank" rel="noopener" aria-label="Google Play"><svg><use href="#i-play"/></svg></a>
+			<a href="mailto:gokberkdokmen@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+		</div>
+	</div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
 </html>
