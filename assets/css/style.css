@@ -188,6 +188,7 @@ html[data-lang="en"] .lang-toggle .opt-en { background: #fff; color: var(--text)
 .side-stack { display: grid; gap: 20px; align-content: start; }
 .edu { padding: 24px; }
 .edu h4 { font-size: 17px; }
+.edu__badge { display: inline-block; vertical-align: 2px; margin-left: 4px; white-space: nowrap; }
 .edu p { color: var(--muted); font-size: 14.5px; margin-top: 4px; }
 .lang-bars { display: grid; gap: 14px; }
 .lang-bar__top { display: flex; justify-content: space-between; font-size: 14.5px; }
