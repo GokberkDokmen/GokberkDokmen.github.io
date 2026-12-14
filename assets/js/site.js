@@ -3,7 +3,6 @@
 	1) TR/EN dil değiştirici (seçim localStorage'da, ilk ziyarette tarayıcı dili)
 	2) Kaydırınca menü arka planı, mobil menü
 	3) Proje filtreleri
-	4) Kaydırınca görünme animasyonu
 */
 (function () {
 	var root = document.documentElement;
@@ -69,19 +68,6 @@
 			});
 		});
 	});
-
-	/* 4) Görünme animasyonu ---------------------------------------------- */
-	var items = document.querySelectorAll('.reveal');
-	if ('IntersectionObserver' in window) {
-		var io = new IntersectionObserver(function (entries) {
-			entries.forEach(function (e) {
-				if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
-			});
-		}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-		items.forEach(function (el) { io.observe(el); });
-	} else {
-		items.forEach(function (el) { el.classList.add('is-visible'); });
-	}
 
 	/* Yıl */
 	var y = document.getElementById('year');

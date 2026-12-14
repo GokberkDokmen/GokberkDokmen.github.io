@@ -2,14 +2,14 @@
 
 Kişisel portfolyo sitem. Canlı: **https://gokberkdokmen.github.io**
 
-Framework ve kütüphane yok — tek HTML, tek CSS, tek JS. GitHub Pages'te doğrudan yayınlanır.
+Framework ve kütüphane yok: tek HTML, tek CSS, tek JS. Yazı tipi Schibsted Grotesk (Google Fonts). GitHub Pages'te doğrudan yayınlanır.
 
 ## Yapı
 
 ```
 index.html              tüm içerik (TR + EN)
 assets/css/style.css    tasarım — renkler/ölçüler en üstte :root içinde
-assets/js/site.js       dil değiştirici, menü, proje filtresi, animasyonlar
+assets/js/site.js       dil değiştirici, mobil menü, proje filtresi
 images/avatar.jpg       profil fotoğrafı
 images/og-profil.jpg    link paylaşıldığında çıkan önizleme görseli
 images/work/            proje görselleri
