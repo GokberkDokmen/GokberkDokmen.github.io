@@ -47,7 +47,7 @@ html[data-lang="tr"] body [lang="en"], html[data-lang="en"] body [lang="tr"] { d
 html[data-lang="tr"] .opt-tr, html[data-lang="en"] .opt-en { color: var(--ink); font-weight: 600; }
 
 /* Giriş */
-.hero { padding: 88px 0 96px; }
+.hero { padding: 32px 0 96px; }
 .hero__grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 88px; align-items: end; }
 .status { color: var(--muted); margin-bottom: 20px; }
 h1 { font-size: clamp(38px, 5.2vw, 62px); line-height: 1.06; font-weight: 600; letter-spacing: -.028em; text-wrap: balance; }
@@ -180,7 +180,7 @@ h4 { font-size: 17px; line-height: 1.4; font-weight: 600; }
 	h1 { font-size: clamp(28px, 10vw, 44px); }
 	.nav__inner { gap: 16px; }
 	.nav__right { gap: 16px; }
-	.hero { padding: 36px 0 72px; }
+	.hero { padding: 12px 0 72px; }
 	.hero__grid, .section-head, .services, .project--app .case, .project--split, .side-stack, .cta { grid-template-columns: minmax(0, 1fr); }
 	.hero__grid { gap: 40px; }
 	.portrait { max-width: 220px; }
