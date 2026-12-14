@@ -84,9 +84,11 @@ h4 { font-size: 17px; line-height: 1.4; font-weight: 600; }
 .filter { color: var(--muted); padding: 4px 0; }
 .filter:hover { color: var(--ink); }
 .filter.is-active { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 7px; }
-.project { margin-bottom: 96px; }
+.project { margin-bottom: 64px; }
 .project:last-child { margin-bottom: 0; }
 .project.is-hidden { display: none; }
+/* Uygulamalar arası çizgi: filtrede üstte kalan ilk projede görünmez */
+.project:not(.is-hidden) ~ .project:not(.is-hidden) { border-top: 1px solid var(--line); padding-top: 64px; }
 .project__head { display: flex; align-items: center; gap: 20px; margin-bottom: 28px; }
 .app-icon { width: 60px; height: 60px; border-radius: 13px; }
 .project__title { flex: 1; min-width: 0; }
@@ -124,6 +126,7 @@ h4 { font-size: 17px; line-height: 1.4; font-weight: 600; }
 .tl-item li + li { margin-top: 4px; }
 .side-stack { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); padding-top: 32px; }
 .edu p { color: var(--muted); }
+.edu p + h4 { margin-top: 20px; }
 .edu__badge { font-weight: 400; color: var(--muted); white-space: nowrap; }
 .edu__badge::before { content: "("; } .edu__badge::after { content: ")"; }
 .lang-bars { margin-top: 4px; }
@@ -188,7 +191,8 @@ h4 { font-size: 17px; line-height: 1.4; font-weight: 600; }
 	.section-head { margin-bottom: 36px; }
 	.section-title { font-size: 26px; }
 	.process { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; margin-top: 44px; }
-	.project { margin-bottom: 72px; }
+	.project { margin-bottom: 48px; }
+	.project:not(.is-hidden) ~ .project:not(.is-hidden) { padding-top: 48px; }
 	.project__head { flex-wrap: wrap; gap: 14px 16px; align-items: flex-start; }
 	.project__rating { flex-basis: 100%; }
 	.gallery { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin: 0 -20px; padding: 0 20px; scroll-padding: 0 20px; scrollbar-width: none; }
