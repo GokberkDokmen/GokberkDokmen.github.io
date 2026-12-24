@@ -93,6 +93,9 @@ h4 { font-size: 17px; line-height: 1.4; font-weight: 600; }
 .app-icon { width: 60px; height: 60px; border-radius: 13px; }
 .project__title { flex: 1; min-width: 0; }
 .project__tagline { color: var(--muted); }
+.title-dl { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+.dl { color: var(--accent); font-size: 17px; white-space: nowrap; }
+.dl b { font-size: 34px; line-height: 1.15; font-weight: 700; letter-spacing: -.02em; }
 .project__rating { color: var(--muted); font-size: 15px; white-space: nowrap; }
 .project__rating b { color: var(--ink); }
 .gallery { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
